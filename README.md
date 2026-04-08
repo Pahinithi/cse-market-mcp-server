@@ -10,8 +10,6 @@ Use with Claude Desktop, Cursor, Windsurf, or any MCP-compatible AI client.
 | cse.lk/api/    | Real-time prices, market summary, sectors, trades |
 | TradingView    | RSI, MACD, Bollinger Bands, EMA, SMA, signals    |
 
-Market hours: Monday to Friday, 10:00 AM to 2:30 PM (Sri Lanka time, UTC+5:30)
-
 ---
 
 ## Setup
